@@ -1,0 +1,14 @@
+name: schedualejob
+
+on:
+  schedule
+    - cron: "0 0 * * *"
+
+jobs:
+  run-script:
+    run-on: ubuntu-latest
+
+    steps:
+      - name: print massage
+      run:echo "schedual workflow"
+
